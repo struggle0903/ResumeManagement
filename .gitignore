@@ -1,0 +1,17 @@
+bin/
+obj/
+node_modules/
+dist/
+artifacts/
+.vs/
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+uploads/
+web/.env.local
+web/.env.*.local
